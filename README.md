@@ -211,10 +211,10 @@ uk-road-accident-analysis/
 ![Overview](screenshots/Overview.png)
 
 ### Trends & Risk
-![Trends and Risk](screenshots/Trends-and-risk.png)
+![Trends and Risk](screenshots/trends-risk.png)
 
 ### Forecast & Data QA
-![Forecast and Data QA](screenshots/Forecast-and-data-qa.png)
+![Forecast and Data QA](screenshots/Forecast.png)
 
 ---
 
