@@ -208,13 +208,13 @@ uk-road-accident-analysis/
 ## 14. Screenshots
 
 ### Overview
-![Overview](screenshots/overview.png)
+![Overview](screenshots/Overview.png)
 
 ### Trends & Risk
-![Trends and Risk](screenshots/trends-and-risk.png)
+![Trends and Risk](screenshots/Trends-and-risk.png)
 
 ### Forecast & Data QA
-![Forecast and Data QA](screenshots/forecast-and-data-qa.png)
+![Forecast and Data QA](screenshots/Forecast-and-data-qa.png)
 
 ---
 
