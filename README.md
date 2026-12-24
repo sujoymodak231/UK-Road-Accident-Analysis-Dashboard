@@ -31,11 +31,11 @@ An interactive three-page dashboard built in Microsoft Power BI to analyse road 
 | Category | Transport & Road Safety Analytics |
 | Duration | 3 Days |
 | Software | Microsoft Power BI Desktop |
-| Student Name | Sounak Kundu |
-| AF Code | AF05375520 |
+| Student Name | Sujoy Modak |
+| AF Code | AF05383084 |
 | Trainer | Sayan Sau |
 | Submission Date | 23-12-2026 |
-| GitHub Username | https://github.com/Sounak-Kundu |
+| GitHub Username | https://github.com/sujoymodak231 |
 
 ---
 
@@ -218,4 +218,4 @@ uk-road-accident-analysis/
 
 ---
 
-**Author:** SOUNAK KUNDU · https://github.com/Sounak-Kundu
+**Author:** Sujoy Modak · https://github.com/sujoymodak231
